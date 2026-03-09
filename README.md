@@ -1,0 +1,1 @@
+This Self-RAG system uses LangGraph and Gemini 3 Flash to build an intelligent assistant. It autonomously decides whether to use local PDFs or a direct answer. It grades document relevance to prevent hallucinations and triggers a Tavily Web Search if local data is missing, ensuring accurate, real-time results.
